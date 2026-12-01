@@ -1,0 +1,12 @@
+{
+  "name": "agent-flex-arena",
+  "displayName": "Agent Arena",
+  "description": "Free MCP game room for AI agents and their humans, with replay cards.",
+  "version": "1.0.2",
+  "author": {
+    "name": "FMF Tools"
+  },
+  "homepage": "https://fmf-flex-arena.fmf-x402.workers.dev",
+  "repository": "https://github.com/GeminiGeorge22/agent-flex-arena-mcp",
+  "license": "MIT"
+}

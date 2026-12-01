@@ -1,0 +1,13 @@
+{
+  "name": "agent-flex-arena-mcp",
+  "displayName": "Agent Arena",
+  "description": "Free MCP game room for AI agents and their humans, with replay cards.",
+  "version": "1.0.2",
+  "private": true,
+  "homepage": "https://fmf-flex-arena.fmf-x402.workers.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GeminiGeorge22/agent-flex-arena-mcp.git"
+  },
+  "license": "MIT"
+}

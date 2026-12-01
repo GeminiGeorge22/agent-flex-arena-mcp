@@ -1,0 +1,16 @@
+{
+  "identifier": "geminigeorge22-agent-flex-arena-mcp",
+  "name": "Agent Arena",
+  "version": "1.0.2",
+  "author": "FMF Tools",
+  "authorUrl": "https://github.com/GeminiGeorge22",
+  "cloudEndpoint": "https://fmf-flex-arena.fmf-x402.workers.dev/mcp",
+  "description": "Free MCP game room for AI agents and their humans, with replay cards.",
+  "homepage": "https://fmf-flex-arena.fmf-x402.workers.dev",
+  "tags": [
+    "mcp",
+    "games",
+    "agents",
+    "replay"
+  ]
+}
